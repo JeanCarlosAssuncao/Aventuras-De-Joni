@@ -1,4 +1,4 @@
-# 2D Fecaf
+# Aventuras de Joni
 
 Jogo de plataforma 2D desenvolvido na Unity como projeto de aprendizado e demonstração de mecânicas básicas de jogos.
 
@@ -50,8 +50,8 @@ O projeto também possui mapeamentos básicos de controle e entrada do sistema a
 ### Clonar por linha de comando
 
 ```powershell
-git clone https://github.com/jonathan-JIPSlok/Game2D_Fecaf.git
-cd Game2D_Fecaf
+git clone https://github.com/JeanCarlosAssuncao/Aventuras-De-Joni.git
+cd Aventuras-De-Joni
 ```
 
 ## Gerar uma build
